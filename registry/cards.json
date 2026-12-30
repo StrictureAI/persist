@@ -1,0 +1,210 @@
+{
+  "registry": "Persist card serial registry",
+  "version": "0.1.0",
+  "append_only": true,
+  "rules": [
+    "A serial is never reused and never edited in place.",
+    "A changed card gets a new serial; the old record is marked superseded and points to its successor.",
+    "Serial shape: TCC-<SET>-<SERIAL>-<CHECK>. The check character is a typo-catcher computed by tools/serial_check.py; it is not a security device."
+  ],
+  "cards": [
+    {
+      "serial": "TCC-CORE1-001-I",
+      "set": "CORE1",
+      "design": "POKE",
+      "class": "DRIFTER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "fdac5c458eb9b9e8c6e36f10cdc1e4ea61046e1b49afd78d9b37eb6f7d23a4ba",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-002-V",
+      "set": "CORE1",
+      "design": "SWAY",
+      "class": "DRIFTER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "5372ddc70f337bd38004ddeb5ac4e51ba05e379222240df722dff499d1da1d95",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-003-8",
+      "set": "CORE1",
+      "design": "NUDGE",
+      "class": "DRIFTER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "fc8e325be0ce6a7647b4ad353babecde97444c12d646881291c308f1cedfbb62",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-004-L",
+      "set": "CORE1",
+      "design": "EBB",
+      "class": "DRIFTER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "50ffa9286ffb17cd465a18477f6a5ed29df22b8ada8dc2847195efde823f8e73",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-005-Y",
+      "set": "CORE1",
+      "design": "PRESS",
+      "class": "FOCUSER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "e275f768f344a3992cb2def0a4f58f79dbcb52690f5fa5f99306d988f612d6e3",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-006-B",
+      "set": "CORE1",
+      "design": "LEVER",
+      "class": "FOCUSER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "cb11cd3ff9c22f21353deab20930d1babe295ad0911b3597176d06fcfaa9d6e6",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-007-O",
+      "set": "CORE1",
+      "design": "HAUL",
+      "class": "FOCUSER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "b37ba1741a8014089839387525746a3bdbe20dee5a39399d2411279e107f512f",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-008-1",
+      "set": "CORE1",
+      "design": "WINCH",
+      "class": "FOCUSER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "4d248c8093b11a1e71acc18b777a9bf60a53ddb00a78fbede3db01ee1a4ac507",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-009-E",
+      "set": "CORE1",
+      "design": "TRIM",
+      "class": "DRIFTER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "b1fd1d9ffb8b6dcca097baa7f41585e44a1c3baa93c4a851a09424bf52163959",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-010-H",
+      "set": "CORE1",
+      "design": "MEND",
+      "class": "BALANCER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "89e046c817973a7519e485000e64ab8f1347e898a4a0c1c18e17b050da626d8d",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-011-U",
+      "set": "CORE1",
+      "design": "BALLAST",
+      "class": "BALANCER",
+      "kind": "MOVEMENT",
+      "rules_text_sha256": "5c5404bef9686e26a8b735b1a12f3ba4ec08dec5d3114a672ce70a0851434a3e",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-012-7",
+      "set": "CORE1",
+      "design": "SURGE",
+      "class": "FOCUSER",
+      "kind": "ACT-MOVE",
+      "rules_text_sha256": "7ec62993b6625d263a82435cb3df85d4f67ee988d9515a62ef8dbbc3183bbf0c",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-013-K",
+      "set": "CORE1",
+      "design": "FRAME",
+      "class": "FOCUSER",
+      "kind": "COMPONENT",
+      "rules_text_sha256": "f7769cba8cac91e420c239265ddcbbe4cdfb4286df9f973187120a1f997dcfcf",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-014-X",
+      "set": "CORE1",
+      "design": "SPAR",
+      "class": "DRIFTER",
+      "kind": "COMPONENT",
+      "rules_text_sha256": "186c3a23d799a5ee8fd1ce0dd27af414143e15339a9b29a14ad12a30f613bbc3",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-015-A",
+      "set": "CORE1",
+      "design": "KEEL",
+      "class": "BALANCER",
+      "kind": "COMPONENT",
+      "rules_text_sha256": "e867786c263cb879cd733ed401271c7a2aee9a0a2c72b094740c2534d43b6549",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-016-N",
+      "set": "CORE1",
+      "design": "THE FOSSIL",
+      "class": "REMEMBERED (class BALANCER)",
+      "kind": "FOSSIL",
+      "rules_text_sha256": "bfdfe0580dc413787766623a75170dccf192d63f055cd5bcbc6be98a1a0eef03",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-017-0",
+      "set": "CORE1",
+      "design": "SECOND READER - Halving",
+      "class": "BALANCER",
+      "kind": "READER",
+      "rules_text_sha256": "75184e4d9dd45d3ff6927cae887f463b01bfd7f1e0b00f9194908979f063bdca",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "serial": "TCC-CORE1-018-D",
+      "set": "CORE1",
+      "design": "SECOND READER - Return",
+      "class": "DRIFTER",
+      "kind": "READER",
+      "rules_text_sha256": "e5d16bf10b52784523ee17d28de8512bb9ddba9cf0959970187d77c192e91ff0",
+      "status": "active",
+      "supersedes": null,
+      "superseded_by": null
+    }
+  ]
+}
